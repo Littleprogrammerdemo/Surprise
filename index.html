@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pucka's Birthday Surprise 🎀</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Comic+Neue&display=swap">
+  <style>
+    body {
+      font-family: 'Comic Neue', cursive;
+      background: linear-gradient(to bottom right, #ffe6f0, #e0ccff);
+      color: #6a1b9a;
+      text-align: center;
+      padding: 50px 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3rem;
+      color: #ff69b4;
+      text-shadow: 2px 2px 6px #fff;
+      margin-bottom: 20px;
+    }
+
+    input[type="password"] {
+      padding: 12px 20px;
+      font-size: 1rem;
+      border: 2px solid #ffb6c1;
+      border-radius: 20px;
+      outline: none;
+      margin-top: 20px;
+      box-shadow: 0 0 10px #ffc0cb;
+    }
+
+    button {
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-left: 10px;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 12px rgba(255, 105, 180, 0.4);
+    }
+
+    button:hover {
+      background-color: #ff85c1;
+      transform: scale(1.05);
+    }
+
+    .hidden-content {
+      display: none;
+      animation: fadeIn 1.2s ease forwards;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff0f6;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 25px rgba(248, 187, 208, 0.5);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #8e24aa;
+      margin: 15px 0;
+    }
+
+    img {
+      max-width: 90%;
+      border: 4px solid #ffb6c1;
+      border-radius: 20px;
+      box-shadow: 0 0 15px #f8bbd0;
+      margin-top: 25px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .background-hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      
+      opacity: 0.15;
+      z-index: -1;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="background-hearts"></div>
+
+  <h1>🎁 View Your Surprise, Pucka!</h1>
+  <input type="password" id="password" placeholder="Enter Password" />
+  <button onclick="checkPassword()">Unlock</button>
+
+  <div id="content" class="hidden-content">
+    <div class="card">
+      <h1>🎂 Happy 18th Birthday!</h1>
+      <p>💖 To my dearest Alime, my sweet Pucka 💖</p>
+      <p>Today is all about you — the most beautiful soul with the kindest heart and the cutest smile.<br>
+      You make everything brighter just by being in it. ✨</p>
+      <p>Thank you for being the amazing, sparkly, loving human you are.<br>
+      I’m beyond lucky to call you my bestie. 💞</p>
+      <p>Love you forever. 💖💫</p>
+      <audio id="birthday-audio" autoplay controls>
+        <source src="happy-birthday-155461.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+      <img src="birthday.jpg" alt="Birthday Cake" />
+    </div>
+  </div>
+
+  <script>
+    function checkPassword() {
+      const password = document.getElementById('password').value;
+      if (password === '06082007') {
+        document.getElementById('content').style.display = 'block';
+      } else {
+        alert('Oops! Wrong password, try again 💭');
+      }
+    }
+  </script>
+</body>
+</html>
